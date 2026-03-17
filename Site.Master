@@ -1,0 +1,95 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="TicketManagement.SiteMaster" %>
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ticket Management</title>
+    <link href="/Content/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+</head>
+<body class="bg-light">
+<form id="form1" runat="server">
+
+    <!-- Top Navbar -->
+    <nav class="navbar navbar-dark bg-dark px-3 shadow-sm" style="height:56px;">
+        <span class="navbar-brand fw-semibold fs-5 mb-0">
+            <i class="fa-solid fa-ticket me-2 text-primary"></i>Ticket Management
+        </span>
+    </nav>
+
+    <div class="d-flex" style="min-height:calc(100vh - 56px);">
+
+        <!-- Sidebar -->
+        <div class="d-flex flex-column bg-dark shadow" style="width:230px; min-width:230px;">
+            <div class="px-3 pt-3 pb-2">
+                <small class="text-uppercase text-secondary fw-semibold" style="font-size:0.68rem; letter-spacing:1.5px;">Navigation</small>
+            </div>
+            <ul class="nav flex-column px-2 gap-1">
+                <li class="nav-item">
+                    <a href="Dashboard.aspx" class="nav-link text-white-50 rounded px-3 py-2 d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-gauge-high fa-fw"></i> Dashboard
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="Users.aspx" class="nav-link text-white-50 rounded px-3 py-2 d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-users fa-fw"></i> Users
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="Movies.aspx" class="nav-link text-white-50 rounded px-3 py-2 d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-film fa-fw"></i> Movies
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="Theatre.aspx" class="nav-link text-white-50 rounded px-3 py-2 d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-building fa-fw"></i> Theatre
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="Hall.aspx" class="nav-link text-white-50 rounded px-3 py-2 d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-door-open fa-fw"></i> Hall
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="Show.aspx" class="nav-link text-white-50 rounded px-3 py-2 d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-clapperboard fa-fw"></i> Show
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="Ticket.aspx" class="nav-link text-white-50 rounded px-3 py-2 d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-ticket fa-fw"></i> Ticket
+                    </a>
+                </li>
+
+                <li class="nav-item mt-2">
+                    <small class="text-uppercase text-secondary fw-semibold px-3" style="font-size:0.68rem; letter-spacing:1.5px;">Reports</small>
+                </li>
+                <li class="nav-item">
+                    <a href="UserTicket.aspx" class="nav-link text-white-50 rounded px-3 py-2 d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-receipt fa-fw"></i> User Tickets
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="TheatreHall.aspx" class="nav-link text-white-50 rounded px-3 py-2 d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-map-location-dot fa-fw"></i> Theatre &amp; Hall
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="MovieTheatherCityHallOccupancyPerformer.aspx" class="nav-link text-white-50 rounded px-3 py-2 d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-chart-bar fa-fw"></i> Movie Performance
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Main Content -->
+        <div class="flex-grow-1 p-4 overflow-auto">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </div>
+
+    </div>
+
+</form>
+</body>
+</html>
